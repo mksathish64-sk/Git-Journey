@@ -126,6 +126,8 @@ or
 git pull origin main
 ```
 
+---
+
 ## 7. git pull
 
 Fetches and updates local repository with changes from remote repository.
