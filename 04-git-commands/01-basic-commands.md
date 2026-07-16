@@ -84,7 +84,49 @@ git push origin main
 
 ---
 
-## 6. git pull
+---
+
+## 6. Upstream
+
+Connects a local branch to its corresponding remote branch so that future `git push` and `git pull` commands can be used without specifying the remote and branch name every time.
+
+### Syntax
+
+```bash
+git push -u <remote-name> <branch-name>
+```
+
+### Example
+
+```bash
+git push -u origin main
+```
+
+After setting the upstream, you can simply use:
+
+```bash
+git push
+```
+
+and
+
+```bash
+git pull
+```
+
+instead of:
+
+```bash
+git push origin main
+```
+
+or
+
+```bash
+git pull origin main
+```
+
+## 7. git pull
 
 Fetches and updates local repository with changes from remote repository.
 
@@ -100,7 +142,7 @@ git pull origin main
 
 ---
 
-## 7. git checkout
+## 8. git checkout
 
 Used to switch between branches or restore files.
 
@@ -116,7 +158,7 @@ git checkout main
 
 ---
 
-## 8. git branch
+## 9. git branch
 
 Creates, lists, or deletes branches.
 
@@ -132,7 +174,7 @@ git branch feature-login
 
 ---
 
-## 9. git merge
+## 10. git merge
 
 Combines changes from one branch into another branch.
 
